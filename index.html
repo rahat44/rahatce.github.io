@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S M Rahat Rahman | Transportation Engineering Researcher</title>
+    <meta name="description" content="PhD Researcher in Transportation Engineering at Oregon State University. Expert in traffic safety analysis, machine learning, and econometric modeling.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --orange: #D73F09;
+            --orange-light: #FF6B35;
+            --navy: #002F6C;
+            --navy-light: #003D8F;
+            --red: #C8102E;
+            --dark: #080C16;
+            --dark-2: #0F1520;
+            --dark-card: #141C2E;
+            --dark-card-2: #1A2540;
+            --light: #F5F7FA;
+            --light-2: #FFFFFF;
+            --text-dark: #0F172A;
+            --text-mid: #475569;
+            --text-light: #CBD5E1;
+            --text-white: #FFFFFF;
+            --shadow-orange: 0 0 30px rgba(215,63,9,0.3);
+            --transition: all 0.3s ease;
+            --radius: 12px;
+        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--light); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3, h4 { line-height: 1.2; font-weight: 700; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .section-padding { padding: 90px 0; }
+        .section-title { font-size: 2.2rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .section-subtitle { color: var(--text-mid); font-size: 1.05rem; margin-bottom: 3rem; }
+        .title-bar { width: 60px; height: 4px; background: linear-gradient(90deg, var(--orange), var(--red)); border-radius: 2px; margin-bottom: 1rem; }
+        .badge { display: inline-block; padding: 0.3rem 0.9rem; border-radius: 50px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.5px; }
+        .badge-orange { background: rgba(215,63,9,0.12); color: var(--orange); border: 1px solid rgba(215,63,9,0.3); }
+        .badge-navy { background: rgba(0,47,108,0.12); color: var(--navy); border: 1px solid rgba(0,47,108,0.3); }
+        .badge-red { background: rgba(200,16,46,0.1); color: var(--red); border: 1px solid rgba(200,16,46,0.25); }
+        .fade-in { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        /* ── NAVBAR ── */
+        #navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(8,12,22,0.96); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(215,63,9,0.15); transition: var(--transition);
+        }
+        #navbar.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+        .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .nav-logo { font-size: 1.1rem; font-weight: 800; color: var(--text-white); letter-spacing: -0.5px; }
+        .nav-logo span { color: var(--orange); }
+        .nav-links { display: flex; align-items: center; gap: 0.1rem; list-style: none; }
+        .nav-links a { color: var(--text-light); font-size: 0.82rem; font-weight: 500; padding: 0.45rem 0.7rem; border-radius: 6px; transition: var(--transition); position: relative; }
+        .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+        .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 0; height: 2px; background: var(--orange); border-radius: 1px; transition: width 0.3s ease; }
+        .nav-links a:hover::after, .nav-links a.active::after { width: 70%; }
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; }
+        .hamburger span { display: block; width: 24px; height: 2px; background: white; border-radius: 2px; transition: var(--transition); }
+
+        /* ── HERO ── */
+        #hero { min-height: 100vh; background: var(--dark); position: relative; display: flex; align-items: center; overflow: hidden; }
+        #hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 50% at 70% 50%, rgba(0,47,108,0.28) 0%, transparent 60%), radial-gradient(ellipse 50% 60% at 15% 80%, rgba(215,63,9,0.18) 0%, transparent 50%); }
+        #hero::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px); background-size: 60px 60px; }
+        .hero-inner { position: relative; z-index: 2; display: grid; grid-template-columns: 320px 1fr; gap: 5rem; align-items: center; max-width: 1200px; margin: 0 auto; padding: 100px 2rem 60px; }
+        .hero-photo-wrap { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+        .hero-photo-ring { position: relative; width: 260px; height: 260px; }
+        .hero-photo-ring::before { content: ''; position: absolute; inset: -5px; border-radius: 50%; background: conic-gradient(var(--orange), var(--navy), var(--red), var(--orange)); animation: spin 8s linear infinite; z-index: 0; }
+        .hero-photo-ring::after { content: ''; position: absolute; inset: -14px; border-radius: 50%; border: 1.5px dashed rgba(215,63,9,0.3); animation: spin 18s linear infinite reverse; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .hero-photo { position: relative; z-index: 1; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center top; border: 5px solid var(--dark); }
+        .hero-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+        .hero-content h1 { font-size: 3rem; color: white; font-weight: 900; letter-spacing: -1.5px; line-height: 1.08; margin-bottom: 0.5rem; }
+        .hero-content h1 span { color: var(--orange); }
+        .hero-title { font-size: 1.1rem; color: var(--orange); font-weight: 600; margin-bottom: 0.35rem; }
+        .hero-location { font-size: 0.9rem; color: var(--text-light); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.4rem; }
+        .hero-location i { color: var(--orange); font-size: 0.82rem; }
+        .hero-bio { font-size: 0.95rem; color: #94A3B8; line-height: 1.78; max-width: 560px; margin-bottom: 2rem; border-left: 3px solid var(--orange); padding-left: 1rem; }
+        .hero-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 0.85rem; margin-bottom: 2rem; }
+        .stat-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(215,63,9,0.2); border-radius: var(--radius); padding: 1rem 0.75rem; text-align: center; transition: var(--transition); }
+        .stat-item:hover { background: rgba(215,63,9,0.1); border-color: var(--orange); transform: translateY(-3px); }
+        .stat-number { font-size: 1.75rem; font-weight: 900; color: var(--orange); line-height: 1; margin-bottom: 0.3rem; }
+        .stat-label { font-size: 0.68rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.8px; font-weight: 500; }
+        .hero-buttons { display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.82rem 1.7rem; border-radius: 8px; font-size: 0.88rem; font-weight: 600; transition: var(--transition); cursor: pointer; border: none; font-family: inherit; }
+        .btn-primary { background: linear-gradient(135deg, var(--orange), #B83208); color: white; box-shadow: 0 4px 20px rgba(215,63,9,0.35); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(215,63,9,0.5); }
+        .btn-outline { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.25); }
+        .btn-outline:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-2px); }
+        .hero-socials { display: flex; gap: 0.65rem; }
+        .social-link { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); color: var(--text-light); font-size: 1rem; transition: var(--transition); }
+        .social-link:hover { background: var(--orange); border-color: var(--orange); color: white; transform: translateY(-3px); box-shadow: var(--shadow-orange); }
+
+        /* ── ABOUT ── */
+        #about { background: var(--light-2); }
+        .about-grid { display: grid; grid-template-columns: 1fr 320px; gap: 4rem; align-items: start; }
+        .about-text p { color: var(--text-mid); margin-bottom: 1rem; font-size: 0.97rem; line-height: 1.82; }
+        .about-sidebar { display: flex; flex-direction: column; gap: 1rem; }
+        .info-card { background: var(--light); border-radius: var(--radius); padding: 1.2rem 1.25rem; border-left: 4px solid var(--orange); }
+        .info-card h4 { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-mid); margin-bottom: 0.5rem; }
+        .info-card p, .info-card a { font-size: 0.88rem; color: var(--text-dark); font-weight: 500; }
+        .info-card a:hover { color: var(--orange); }
+        .affiliation-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+
+        /* ── RESEARCH ── */
+        #research { background: var(--dark-2); }
+        #research .section-title { color: white; }
+        #research .section-subtitle { color: var(--text-light); }
+        .research-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.2rem; }
+        .research-card { background: var(--dark-card); border: 1px solid rgba(215,63,9,0.12); border-radius: var(--radius); padding: 1.65rem; transition: var(--transition); position: relative; overflow: hidden; }
+        .research-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--orange), var(--red)); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
+        .research-card:hover { border-color: rgba(215,63,9,0.4); transform: translateY(-4px); box-shadow: var(--shadow-orange); }
+        .research-card:hover::before { transform: scaleX(1); }
+        .research-icon { width: 48px; height: 48px; border-radius: 11px; background: rgba(215,63,9,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; font-size: 1.2rem; color: var(--orange); }
+        .research-card h3 { font-size: 0.97rem; color: white; margin-bottom: 0.55rem; font-weight: 600; }
+        .research-card p { font-size: 0.83rem; color: var(--text-light); line-height: 1.65; }
+
+        /* ── EDUCATION ── */
+        #education { background: var(--light); }
+        .edu-timeline { position: relative; padding-left: 2rem; }
+        .edu-timeline::before { content: ''; position: absolute; left: 0; top: 6px; bottom: 6px; width: 3px; background: linear-gradient(180deg, var(--orange), var(--navy), var(--red)); border-radius: 3px; }
+        .edu-item { position: relative; margin-bottom: 2.5rem; padding-left: 2rem; }
+        .edu-item::before { content: ''; position: absolute; left: -2.42rem; top: 0.4rem; width: 13px; height: 13px; border-radius: 50%; background: var(--orange); border: 3px solid var(--light); box-shadow: 0 0 0 3px rgba(215,63,9,0.25); }
+        .edu-year { font-size: 0.78rem; font-weight: 700; color: var(--orange); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.25rem; }
+        .edu-degree { font-size: 1.08rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.2rem; }
+        .edu-school { font-size: 0.93rem; color: var(--navy); font-weight: 600; margin-bottom: 0.45rem; }
+        .edu-detail { font-size: 0.83rem; color: var(--text-mid); line-height: 1.65; }
+
+        /* ── EXPERIENCE ── */
+        #experience { background: var(--dark-2); }
+        #experience .section-title { color: white; }
+        #experience .section-subtitle { color: var(--text-light); }
+        .exp-group { margin-bottom: 2.5rem; }
+        .exp-org { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
+        .exp-org-icon { width: 42px; height: 42px; border-radius: 10px; background: linear-gradient(135deg, var(--orange), var(--red)); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.05rem; flex-shrink: 0; }
+        .exp-org-name { font-size: 1.02rem; font-weight: 700; color: white; }
+        .exp-org-location { font-size: 0.8rem; color: var(--text-light); }
+        .exp-role { background: var(--dark-card); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); margin-bottom: 0.65rem; overflow: hidden; transition: var(--transition); }
+        .exp-role:hover { border-color: rgba(215,63,9,0.3); }
+        .exp-role-header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.25rem; cursor: pointer; user-select: none; gap: 1rem; }
+        .exp-role-title { font-size: 0.92rem; font-weight: 600; color: white; }
+        .exp-role-meta { display: flex; align-items: center; gap: 0.85rem; flex-shrink: 0; }
+        .exp-role-date { font-size: 0.76rem; color: var(--orange); font-weight: 600; white-space: nowrap; }
+        .exp-chevron { color: var(--text-light); transition: transform 0.3s ease; font-size: 0.78rem; }
+        .exp-role.open .exp-chevron { transform: rotate(180deg); }
+        .exp-role-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+        .exp-role.open .exp-role-body { max-height: 600px; }
+        .exp-role-content { padding: 0.75rem 1.25rem 1.25rem; border-top: 1px solid rgba(255,255,255,0.06); }
+        .exp-role-content ul { list-style: none; }
+        .exp-role-content ul li { font-size: 0.85rem; color: var(--text-light); padding: 0.28rem 0; padding-left: 1.2rem; position: relative; }
+        .exp-role-content ul li::before { content: '▸'; position: absolute; left: 0; color: var(--orange); }
+
+        /* ── PUBLICATIONS ── */
+        #publications { background: var(--light-2); }
+        .pub-meta-bar { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; padding: 1.2rem 1.5rem; background: linear-gradient(135deg, var(--navy), #003D8F); border-radius: var(--radius); color: white; flex-wrap: wrap; }
+        .pub-metric { text-align: center; min-width: 60px; }
+        .pub-metric-num { font-size: 1.75rem; font-weight: 900; color: var(--orange); line-height: 1; }
+        .pub-metric-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.75); }
+        .pub-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.2); }
+        .pub-meta-link { margin-left: auto; }
+        .pub-filters { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+        .pub-filter-btn { padding: 0.42rem 1rem; border-radius: 6px; font-size: 0.82rem; font-weight: 600; cursor: pointer; border: 1.5px solid #E2E8F0; background: white; color: var(--text-mid); transition: var(--transition); font-family: inherit; }
+        .pub-filter-btn:hover, .pub-filter-btn.active { background: var(--orange); color: white; border-color: var(--orange); }
+        .pub-item { background: var(--light); border: 1px solid #E2E8F0; border-radius: var(--radius); margin-bottom: 0.7rem; overflow: hidden; transition: var(--transition); }
+        .pub-item:hover { border-color: var(--orange); box-shadow: 0 4px 20px rgba(215,63,9,0.08); }
+        .pub-item-header { display: flex; justify-content: space-between; align-items: flex-start; padding: 1rem 1.25rem; cursor: pointer; gap: 1rem; }
+        .pub-item-left { flex: 1; }
+        .pub-year-badge { display: inline-block; padding: 0.18rem 0.6rem; background: rgba(215,63,9,0.1); color: var(--orange); border-radius: 4px; font-size: 0.73rem; font-weight: 700; margin-bottom: 0.35rem; }
+        .pub-title { font-size: 0.93rem; font-weight: 600; color: var(--text-dark); line-height: 1.5; margin-bottom: 0.25rem; }
+        .pub-venue { font-size: 0.8rem; color: var(--text-mid); font-style: italic; }
+        .pub-item-right { display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; }
+        .pub-cite { text-align: center; min-width: 40px; }
+        .pub-cite-num { font-size: 1.15rem; font-weight: 800; color: var(--navy); }
+        .pub-cite-label { font-size: 0.62rem; color: var(--text-mid); text-transform: uppercase; letter-spacing: 0.5px; }
+        .pub-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+        .pub-item.open .pub-body { max-height: 200px; }
+        .pub-body-content { padding: 0.85rem 1.25rem 1.1rem; border-top: 1px solid #E8ECF0; }
+        .pub-authors { font-size: 0.84rem; color: var(--text-mid); line-height: 1.65; }
+        .pub-authors strong { color: var(--orange); font-weight: 700; }
+        .pub-hidden { display: none; }
+
+        /* ── SKILLS ── */
+        #skills { background: var(--dark-2); }
+        #skills .section-title { color: white; }
+        #skills .section-subtitle { color: var(--text-light); }
+        .skills-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.4rem; }
+        .skill-group { background: var(--dark-card); border: 1px solid rgba(255,255,255,0.07); border-radius: var(--radius); padding: 1.5rem; transition: var(--transition); }
+        .skill-group:hover { border-color: rgba(215,63,9,0.3); }
+        .skill-group-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .skill-group-icon { width: 36px; height: 36px; border-radius: 8px; background: rgba(215,63,9,0.15); display: flex; align-items: center; justify-content: center; color: var(--orange); font-size: 0.88rem; flex-shrink: 0; }
+        .skill-group h3 { font-size: 0.82rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 0.8px; }
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+        .skill-tag { padding: 0.32rem 0.8rem; border-radius: 6px; font-size: 0.78rem; font-weight: 500; background: rgba(255,255,255,0.06); color: var(--text-light); border: 1px solid rgba(255,255,255,0.09); transition: var(--transition); }
+        .skill-tag:hover { background: rgba(215,63,9,0.18); color: var(--orange); border-color: rgba(215,63,9,0.4); }
+        .lang-item { margin-bottom: 0.7rem; }
+        .lang-header { display: flex; justify-content: space-between; margin-bottom: 0.38rem; }
+        .lang-name { font-size: 0.85rem; color: var(--text-light); font-weight: 500; }
+        .lang-level { font-size: 0.76rem; color: var(--text-mid); }
+        .lang-bar { height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px; overflow: hidden; }
+        .lang-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, var(--orange), var(--red)); }
+
+        /* ── AWARDS ── */
+        #awards { background: var(--light-2); }
+        .awards-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2.5rem; }
+        .awards-col h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 1.2rem; padding-bottom: 0.5rem; border-bottom: 2px solid rgba(0,47,108,0.15); }
+        .award-item { display: flex; align-items: flex-start; gap: 1rem; padding: 1rem 1.1rem; background: var(--light); border-radius: var(--radius); margin-bottom: 0.7rem; border: 1px solid #E8ECF0; transition: var(--transition); }
+        .award-item:hover { border-color: var(--orange); transform: translateX(4px); box-shadow: 0 4px 15px rgba(215,63,9,0.08); }
+        .award-icon { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+        .award-icon.gold { background: rgba(255,196,0,0.15); color: #E6A817; }
+        .award-icon.orange { background: rgba(215,63,9,0.12); color: var(--orange); }
+        .award-icon.navy { background: rgba(0,47,108,0.12); color: var(--navy); }
+        .award-icon.green { background: rgba(16,185,129,0.12); color: #10B981; }
+        .award-text h4 { font-size: 0.88rem; font-weight: 600; color: var(--text-dark); margin-bottom: 0.2rem; }
+        .award-text p { font-size: 0.78rem; color: var(--text-mid); }
+
+        /* ── SERVICE ── */
+        #service { background: var(--navy); }
+        #service .section-title { color: white; }
+        #service .section-subtitle { color: rgba(255,255,255,0.7); }
+        #service .title-bar { background: linear-gradient(90deg, var(--orange), var(--red)); }
+        .service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.2rem; }
+        .service-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); padding: 1.5rem; transition: var(--transition); }
+        .service-card:hover { background: rgba(215,63,9,0.15); border-color: rgba(215,63,9,0.4); transform: translateY(-4px); }
+        .service-card-icon { width: 44px; height: 44px; border-radius: 10px; background: rgba(215,63,9,0.2); display: flex; align-items: center; justify-content: center; color: var(--orange); font-size: 1.1rem; margin-bottom: 1rem; }
+        .service-card h3 { font-size: 0.93rem; font-weight: 700; color: white; margin-bottom: 0.25rem; }
+        .service-card-role { font-size: 0.8rem; color: var(--orange); font-weight: 600; margin-bottom: 0.3rem; }
+        .service-card-date { font-size: 0.76rem; color: rgba(255,255,255,0.5); margin-bottom: 0.7rem; }
+        .service-card p { font-size: 0.82rem; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+        /* ── CONTACT ── */
+        #contact { background: var(--dark); }
+        #contact .section-title { color: white; }
+        #contact .section-subtitle { color: var(--text-light); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+        .contact-info-list { display: flex; flex-direction: column; gap: 0.85rem; }
+        .contact-info-item { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.2rem; background: var(--dark-card); border: 1px solid rgba(255,255,255,0.07); border-radius: var(--radius); transition: var(--transition); }
+        .contact-info-item:hover { border-color: rgba(215,63,9,0.4); }
+        .contact-info-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(215,63,9,0.15); display: flex; align-items: center; justify-content: center; color: var(--orange); font-size: 0.92rem; flex-shrink: 0; }
+        .contact-info-text h4 { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-mid); margin-bottom: 0.18rem; }
+        .contact-info-text a, .contact-info-text p { font-size: 0.88rem; color: var(--text-light); font-weight: 500; }
+        .contact-info-text a:hover { color: var(--orange); }
+        .contact-links-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.7rem; }
+        .contact-link-card { display: flex; align-items: center; gap: 0.75rem; padding: 0.95rem 1.1rem; background: var(--dark-card); border: 1px solid rgba(255,255,255,0.07); border-radius: var(--radius); transition: var(--transition); color: var(--text-light); }
+        .contact-link-card:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-3px); }
+        .contact-link-card i { font-size: 1.15rem; width: 22px; text-align: center; }
+        .contact-link-card span { font-size: 0.85rem; font-weight: 600; }
+
+        /* ── FOOTER ── */
+        footer { background: #050810; text-align: center; padding: 2rem; color: rgba(255,255,255,0.3); font-size: 0.8rem; }
+        footer span { color: var(--orange); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 1024px) {
+            .hero-inner { grid-template-columns: 280px 1fr; gap: 3rem; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .research-grid { grid-template-columns: repeat(2,1fr); }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; background: rgba(8,12,22,0.98); padding: 1rem; flex-direction: column; border-bottom: 1px solid rgba(215,63,9,0.2); }
+            .nav-links.open { display: flex; }
+            .hamburger { display: flex; }
+            .hero-inner { grid-template-columns: 1fr; text-align: center; padding-top: 100px; gap: 2.5rem; }
+            .hero-photo-wrap { order: -1; }
+            .hero-photo-ring { width: 210px; height: 210px; }
+            .hero-location, .hero-buttons, .hero-socials { justify-content: center; }
+            .hero-bio { text-align: left; }
+            .hero-stats { grid-template-columns: repeat(2,1fr); }
+            .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .research-grid, .skills-grid, .awards-grid, .service-grid { grid-template-columns: 1fr; }
+            .contact-links-grid { grid-template-columns: 1fr; }
+            .section-title { font-size: 1.85rem; }
+            .section-padding { padding: 65px 0; }
+            .pub-divider { display: none; }
+        }
+        @media (max-width: 480px) {
+            .hero-content h1 { font-size: 2rem; }
+            .container { padding: 0 1.25rem; }
+            .hero-stats { grid-template-columns: repeat(2,1fr); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <a href="#hero" class="nav-logo">S M <span>Rahat</span> Rahman</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="hero">
+    <div class="hero-inner">
+        <div class="hero-photo-wrap fade-in">
+            <div class="hero-photo-ring">
+                <img src="Professional Headshot.png" alt="S M Rahat Rahman" class="hero-photo">
+            </div>
+            <div class="hero-tags">
+                <span class="badge badge-orange">GAANN Fellow · OSU</span>
+                <span class="badge badge-navy">Transportation Engineer</span>
+                <span class="badge badge-red">ASCE Member</span>
+            </div>
+        </div>
+
+        <div class="hero-content fade-in">
+            <h1>S M Rahat<br><span>Rahman</span>, MS</h1>
+            <div class="hero-title">PhD Researcher · Transportation Engineering</div>
+            <div class="hero-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Oregon State University &nbsp;·&nbsp; Corvallis, Oregon
+            </div>
+            <p class="hero-bio">
+                Transportation Engineering researcher at the intersection of traffic safety, econometric modeling, and machine learning — building data-driven models that make roads safer and transportation systems more efficient.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="53">0</div>
+                    <div class="stat-label">Citations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4">0</div>
+                    <div class="stat-label">h-index</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-label">Publications</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">Yrs Experience</div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="Resume_SMRahat.pdf" download class="btn btn-primary">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://www.linkedin.com/in/smrahat-rahman/" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.researchgate.net/profile/S_M_Rahman5" target="_blank" class="social-link" title="ResearchGate"><i class="fab fa-researchgate"></i></a>
+                <a href="https://scholar.google.com/citations?user=HXSZqVsAAAAJ&hl=en" target="_blank" class="social-link" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                <a href="mailto:rahatce44@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://sites.google.com/view/s-m-rahat/home" target="_blank" class="social-link" title="Personal Website"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Transportation engineer, researcher & educator</p>
+        <div class="about-grid">
+            <div class="about-text fade-in">
+                <p>I am a PhD student at Oregon State University's Transportation Safety and Logistics Lab, funded by the GAANN Fellowship from the U.S. Department of Education. My work sits at the intersection of traditional transportation engineering and machine/deep learning — I build models that help make roads safer and systems more efficient.</p>
+                <p>My technical toolkit covers traffic signal design, intersection and roundabout capacity analysis, traffic impact studies, and simulation using SYNCHRO and CORSIM. I have working knowledge of the Highway Capacity Manual (HCM) methodology, HSM, TIA, level-of-service analysis, and multimodal transportation planning.</p>
+                <p>On the safety side, I conduct road safety audits, analyze pedestrian and cyclist behavior, and assess conflict points at high-risk locations. For data and modeling, I work in Python and RStudio to analyze crash datasets, develop injury severity models, and apply machine learning and deep learning to large-scale transportation datasets from multiple state DOTs.</p>
+                <p>Before my PhD, I led the Civil Engineering department at Port City International University in Bangladesh for over 6 years, teaching Transportation and Pavement Engineering — an experience that sharpened my ability to communicate complex technical work to diverse audiences. I am actively seeking roles in traffic engineering, transportation safety, transportation planning, or infrastructure analytics.</p>
+            </div>
+            <div class="about-sidebar fade-in">
+                <div class="info-card">
+                    <h4>Current Position</h4>
+                    <p>Graduate Fellow (GAANN)</p>
+                    <p style="color:var(--text-mid);font-size:0.8rem;margin-top:0.2rem;">Transportation Safety & Logistics Lab, OSU</p>
+                </div>
+                <div class="info-card">
+                    <h4>Contact</h4>
+                    <a href="mailto:rahatce44@gmail.com">rahatce44@gmail.com</a><br>
+                    <a href="mailto:rahmansm@oregonstate.edu" style="font-size:0.8rem;color:var(--text-mid);">rahmansm@oregonstate.edu</a>
+                </div>
+                <div class="info-card">
+                    <h4>Languages</h4>
+                    <p>English &nbsp;·&nbsp; Full Professional</p>
+                    <p>Bengali &nbsp;·&nbsp; Native / Bilingual</p>
+                </div>
+                <div class="info-card">
+                    <h4>Affiliations</h4>
+                    <div class="affiliation-badges">
+                        <span class="badge badge-navy">ASCE Member</span>
+                        <span class="badge badge-orange">TRB Reviewer</span>
+                        <span class="badge badge-red">TRR Reviewer</span>
+                    </div>
+                </div>
+                <div class="info-card" style="border-left-color:var(--navy)">
+                    <h4>Fellowship</h4>
+                    <p style="font-size:0.83rem;">Lilo &amp; Richard Smith Transportation Engineering Scholarship · OSU</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     RESEARCH
+════════════════════════════════════════ -->
+<section id="research" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Research Interests</h2>
+        <p class="section-subtitle">Advancing transportation safety through data-driven methodologies</p>
+        <div class="research-grid">
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-car-crash"></i></div>
+                <h3>Traffic Safety Analysis</h3>
+                <p>Investigating crash contributing factors across roadway types, environmental conditions, and user groups using large-scale multi-state DOT datasets.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-chart-bar"></i></div>
+                <h3>Crash Injury Severity Modeling</h3>
+                <p>Applying discrete choice models (multinomial/ordered logit/probit) to quantify the influence of roadway, behavioral, and environmental variables on crash outcomes.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-biking"></i></div>
+                <h3>Vulnerable Road Users</h3>
+                <p>Analyzing safety outcomes for bicyclists, pedestrians, and motorcyclists — identifying high-risk conditions and evidence-based countermeasures.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-brain"></i></div>
+                <h3>Machine Learning &amp; Deep Learning</h3>
+                <p>Developing and benchmarking ML/DL models (MLP, CNN, RNN, KAN) for crash severity prediction, including class imbalance correction strategies.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-traffic-light"></i></div>
+                <h3>Traffic Signal Optimization</h3>
+                <p>Optimizing signal timing and intersection operations using SYNCHRO and HCM methodology to improve level of service and reduce delay.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-circle-notch"></i></div>
+                <h3>Roundabout Design &amp; TIA</h3>
+                <p>Conducting traffic impact assessments and roundabout capacity analyses for proposed developments and corridor improvement projects.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>Geospatial Analysis</h3>
+                <p>Using ArcGIS, QGIS, OSMnx, and GeoPandas for crash mapping, hotspot identification, and spatial pattern analysis in transportation datasets.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-road"></i></div>
+                <h3>Pavement Materials</h3>
+                <p>Experimental research on polymer-modified asphalt binders, recycled plastics compatibility, and rheological characterization — FHWA and LTRC funded.</p>
+            </div>
+            <div class="research-card fade-in">
+                <div class="research-icon"><i class="fas fa-project-diagram"></i></div>
+                <h3>Econometrics &amp; Discrete Choice</h3>
+                <p>Applying econometric frameworks to model traveler behavior and transportation safety outcomes — with expertise in NLOGIT and multinomial probit models.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     EDUCATION
+════════════════════════════════════════ -->
+<section id="education" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">Academic journey across three continents</p>
+        <div class="edu-timeline fade-in">
+            <div class="edu-item">
+                <div class="edu-year">2024 – Present</div>
+                <div class="edu-degree">Doctor of Philosophy (PhD) · Civil Engineering</div>
+                <div class="edu-school">Oregon State University · Corvallis, Oregon, USA</div>
+                <div class="edu-detail">GAANN Fellowship · Lilo &amp; Richard Smith Transportation Engineering Scholarship<br>Coursework: Traffic Operations &amp; Design · Transportation Safety Analysis · Method of Data Analysis · Driving Simulation · Advanced Transportation Supply &amp; Demand Modeling</div>
+            </div>
+            <div class="edu-item">
+                <div class="edu-year">2021 – 2024</div>
+                <div class="edu-degree">Master of Science (MS) · Civil Engineering</div>
+                <div class="edu-school">Louisiana Tech University · Ruston, Louisiana, USA</div>
+                <div class="edu-detail">Coursework: Advanced Highway Engineering · Statistical Analysis for Six Sigma · Theory of Probability · Statistical Learning (Machine Learning)</div>
+            </div>
+            <div class="edu-item">
+                <div class="edu-year">2010 – 2014</div>
+                <div class="edu-degree">Bachelor of Science with Honors · Civil Engineering</div>
+                <div class="edu-school">Ahsanullah University of Science and Technology (AUST) · Dhaka, Bangladesh</div>
+                <div class="edu-detail">Specialization: Transportation Engineering · Dean's List of Honor · University Merit Scholarship</div>
+            </div>
+            <div class="edu-item">
+                <div class="edu-year">2007 – 2009</div>
+                <div class="edu-degree">Higher Secondary Certificate (HSC) · Science</div>
+                <div class="edu-school">Haji Mohammad Mohsin College · Chittagong, Bangladesh</div>
+            </div>
+            <div class="edu-item">
+                <div class="edu-year">2002 – 2007</div>
+                <div class="edu-degree">Secondary School Certificate (SSC) · Science</div>
+                <div class="edu-school">Chittagong Collegiate School · Chittagong, Bangladesh</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     EXPERIENCE
+════════════════════════════════════════ -->
+<section id="experience" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Experience</h2>
+        <p class="section-subtitle">10+ years across research, teaching, and academic leadership</p>
+
+        <!-- OSU -->
+        <div class="exp-group fade-in">
+            <div class="exp-org">
+                <div class="exp-org-icon"><i class="fas fa-university"></i></div>
+                <div>
+                    <div class="exp-org-name">Oregon State University</div>
+                    <div class="exp-org-location">Corvallis, Oregon, USA</div>
+                </div>
+            </div>
+            <div class="exp-role open">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Graduate Fellow — Transportation Safety &amp; Logistics Lab</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Jun 2025 – Present</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Conducted independent and team-based research on traffic safety, focusing on advanced data analytics and modeling</li>
+                        <li>Investigated vulnerable road users-related crash data from multi-state DOTs (Washington, Pennsylvania, Oregon)</li>
+                        <li>Applied econometrics and statistical modeling in transportation safety research</li>
+                        <li>Delivered research insights at global conferences (TRB, ICTD) and fostered partnerships through professional organization activities</li>
+                    </ul></div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Graduate Fellow — Lilo &amp; Richard Smith Scholarship Recipient</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Sep 2024 – Jun 2025</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Restructured raw transportation crash data into analysis-ready form for NLOGIT econometric modeling</li>
+                        <li>Processed, cleansed, and validated large-scale datasets across multiple research areas</li>
+                        <li>Applied spatial and statistical tools to extract key trends and present findings through visualizations</li>
+                        <li>Collaborated with a diverse research team of 5 to publish articles for TRB and peer-reviewed journals</li>
+                        <li>Built and deployed data-driven estimation and prediction models integrating multiple databases</li>
+                    </ul></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Louisiana Tech -->
+        <div class="exp-group fade-in">
+            <div class="exp-org">
+                <div class="exp-org-icon" style="background:linear-gradient(135deg,var(--navy),#003D8F)"><i class="fas fa-flask"></i></div>
+                <div>
+                    <div class="exp-org-name">Louisiana Tech University</div>
+                    <div class="exp-org-location">Ruston, Louisiana, USA</div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Graduate Research Assistant — Transportation &amp; Asphalt Lab</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Mar 2021 – Aug 2024</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Improving Compatibility of Waste Plastic and Asphalt Binder — FHWA Exploratory Advanced Research Program (Mar 2021 – Jul 2024)</li>
+                        <li>Low &amp; Intermediate Temperature Evaluation of Binders via Dynamic Shear Rheometer — LTRC Funded (Oct 2023 – Jan 2024)</li>
+                        <li>Improving Asphalt Binder Properties Using Recycled Plastics and Crosslinking Agents — LTRC Funded (Mar 2021 – Dec 2021)</li>
+                        <li>Expertise in asphalt binder rheological tests and pavement material characterization</li>
+                    </ul></div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Graduate Teaching Assistant</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Sep 2021 – May 2024</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Assisted with Highway Engineering I &amp; II, Fluid Mechanics laboratory and lecture sessions</li>
+                        <li>Courses: CVEN 340 Structural Analysis · CVEN-324 Soils Engineering · MEMT 313 Elementary Fluid Mechanics</li>
+                        <li>Duties: teaching fluid lab, grading, proctoring exams, supporting student experiments</li>
+                    </ul></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PCIU -->
+        <div class="exp-group fade-in">
+            <div class="exp-org">
+                <div class="exp-org-icon" style="background:linear-gradient(135deg,var(--red),#8B0000)"><i class="fas fa-chalkboard-teacher"></i></div>
+                <div>
+                    <div class="exp-org-name">Port City International University (PCIU)</div>
+                    <div class="exp-org-location">Chittagong, Bangladesh · 6 years 5 months</div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Head (Chairman) of Civil Engineering Department</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Sep 2020 – Jan 2021</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Led the Civil Engineering department with full administrative and academic oversight</li>
+                        <li>Research on congestion control, pedestrian behavior, traffic impact assessment, and solid waste management</li>
+                        <li>Supervised undergraduate thesis projects and research programs</li>
+                    </ul></div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Senior Lecturer &amp; Lab Manager</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Dec 2017 – Jan 2021</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Instructed Transportation Engineering I, II, III · Pavement Engineering · Fluid Mechanics · Mechanics of Solids</li>
+                        <li>Managed Transportation Engineering Lab (2015–2018) as Lab Coordinator</li>
+                        <li>Published research in transportation engineering; supervised undergraduate theses</li>
+                        <li>Represented university as speaker and guest lecturer</li>
+                    </ul></div>
+                </div>
+            </div>
+            <div class="exp-role">
+                <div class="exp-role-header" onclick="toggleExp(this)">
+                    <div class="exp-role-title">Lecturer &amp; Examiner</div>
+                    <div class="exp-role-meta"><span class="exp-role-date">Sep 2014 – Dec 2017</span><i class="fas fa-chevron-down exp-chevron"></i></div>
+                </div>
+                <div class="exp-role-body">
+                    <div class="exp-role-content"><ul>
+                        <li>Taught CE 351/353/451 Transportation Engineering series · Fluid Mechanics · Geotechnical Engineering · Surveying</li>
+                        <li>Assistant Proctor responsible for campus discipline and invigilated 6 university admission exams (CU, CVASU)</li>
+                        <li>Guest Lecturer at Textile Engineering College, Zorargonj (Nov 2016 – Jul 2018): Engineering Drawing, Engineering Materials</li>
+                    </ul></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     PUBLICATIONS
+════════════════════════════════════════ -->
+<section id="publications" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Publications</h2>
+        <p class="section-subtitle">Peer-reviewed research in transportation safety and engineering</p>
+
+        <div class="pub-meta-bar fade-in">
+            <div class="pub-metric"><div class="pub-metric-num">53</div><div class="pub-metric-label">Total Citations</div></div>
+            <div class="pub-divider"></div>
+            <div class="pub-metric"><div class="pub-metric-num">4</div><div class="pub-metric-label">h-index</div></div>
+            <div class="pub-divider"></div>
+            <div class="pub-metric"><div class="pub-metric-num">1</div><div class="pub-metric-label">i10-index</div></div>
+            <div class="pub-divider"></div>
+            <div class="pub-metric"><div class="pub-metric-num">12+</div><div class="pub-metric-label">Publications</div></div>
+            <a href="https://scholar.google.com/citations?user=HXSZqVsAAAAJ&hl=en" target="_blank" class="btn btn-outline pub-meta-link" style="border-color:rgba(255,255,255,0.3);color:white;font-size:0.8rem;padding:0.55rem 1.1rem;">
+                <i class="fas fa-graduation-cap"></i> Google Scholar
+            </a>
+        </div>
+
+        <div class="pub-filters fade-in">
+            <button class="pub-filter-btn active" onclick="filterPubs('all',this)">All</button>
+            <button class="pub-filter-btn" onclick="filterPubs('2026',this)">2026</button>
+            <button class="pub-filter-btn" onclick="filterPubs('2020',this)">2020–2023</button>
+            <button class="pub-filter-btn" onclick="filterPubs('early',this)">2014–2017</button>
+        </div>
+
+        <div id="pubList">
+            <div class="pub-item fade-in" data-year="2026">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2026 · ICTD</div>
+                        <div class="pub-title">Modeling Injury Severity in Animal-Related Single-Vehicle Crashes Under Varying Lighting Conditions</div>
+                        <div class="pub-venue">International Conference on Transportation and Development</div>
+                    </div>
+                    <div class="pub-item-right"><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong>, Hernandez, S., Albatayneh, R.M.R., &amp; Rahman, M.M. (2026). International Conference on Transportation and Development.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2026">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2026 · TRB</div>
+                        <div class="pub-title">Facility Type and Bicyclist Injury Severity in Daylight Crashes: Evidence from Washington State</div>
+                        <div class="pub-venue">105th Annual Meeting of the Transportation Research Board, Washington DC</div>
+                    </div>
+                    <div class="pub-item-right"><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong>, Hernandez, S., Rahman, M.M., &amp; Albatayneh, R.M.R. (2026). 105th Annual Meeting of the Transportation Research Board.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2026">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2026 · TRB</div>
+                        <div class="pub-title">Investigating Injury Severity Differences in Alcohol-Impaired Crashes on Curved and Straight Roads</div>
+                        <div class="pub-venue">105th Annual Meeting of the Transportation Research Board, Washington DC</div>
+                    </div>
+                    <div class="pub-item-right"><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors">Albatayneh, R.M.R., Hernandez, S., Rahman, M.M., <strong>Rahman, S.M.R.</strong>, &amp; Saeidian, P. (2026). 105th Annual Meeting of the Transportation Research Board.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2026">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2026 · ICTD</div>
+                        <div class="pub-title">The Role of Cell Phone Distraction in Young Driver Crash Severity: Evidence from Oregon</div>
+                        <div class="pub-venue">International Conference on Transportation and Development</div>
+                    </div>
+                    <div class="pub-item-right"><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors">Rahman, M.M., Hernandez, S., <strong>Rahman, S.M.R.</strong>, &amp; Nickens, B.J. (2026). International Conference on Transportation and Development.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2026">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2026 · ICTD</div>
+                        <div class="pub-title">Data-Driven Analysis of Injury Severity in Pennsylvania Single-Motorcycle Lane-Departure Crashes</div>
+                        <div class="pub-venue">International Conference on Transportation and Development</div>
+                    </div>
+                    <div class="pub-item-right"><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors">Barua, R., <strong>Rahman, S.M.R.</strong>, Das, S., &amp; Saeidian, P. (2026). International Conference on Transportation and Development.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2020">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2023 · Journal</div>
+                        <div class="pub-title">Understanding Phase Separation and SARA Fractions of Modified Asphalt Binder</div>
+                        <div class="pub-venue">Peer-reviewed Journal</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">2</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2023). Understanding Phase Separation and SARA Fractions of Modified Asphalt Binder.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2020">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2020 · Journal</div>
+                        <div class="pub-title">Assessment of Ambient Air Quality in Major Cities of Bangladesh</div>
+                        <div class="pub-venue">Peer-reviewed Journal</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">7</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2020). Assessment of Ambient Air Quality in Major Cities of Bangladesh.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="2020">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2020 · Conference</div>
+                        <div class="pub-title">Study on Pedestrian Crossing Behaviour at Un-Signalized Intersection</div>
+                        <div class="pub-venue">Transportation Research Conference</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">3</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2020). Study on Pedestrian Crossing Behaviour at Un-Signalized Intersection.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="early">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2017 · Journal</div>
+                        <div class="pub-title">Evacuation Plan For Disaster Management in Coastal Bangladesh</div>
+                        <div class="pub-venue">Peer-reviewed Journal</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">4</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2017). Evacuation Plan For Disaster Management in Coastal Bangladesh.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="early">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2016 · Journal</div>
+                        <div class="pub-title">Application of Kitchen Waste in Biogas System: A Solution for Solid Waste Management in Chittagong</div>
+                        <div class="pub-venue">Peer-reviewed Journal</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">7</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2016). Application of Kitchen Waste in Biogas System: A Solution for Solid Waste Management in Chittagong.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="early">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2015 · Journal</div>
+                        <div class="pub-title">Comparison of User Equilibrium and System Optimum Traffic Assignment Methods</div>
+                        <div class="pub-venue">Transportation Engineering Journal</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">3</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2015). Comparison of User Equilibrium and System Optimum Traffic Assignment Methods.</p></div></div>
+            </div>
+
+            <div class="pub-item fade-in" data-year="early">
+                <div class="pub-item-header" onclick="togglePub(this.parentElement)">
+                    <div class="pub-item-left">
+                        <div class="pub-year-badge">2014 · Journal</div>
+                        <div class="pub-title">Determination of Trip Attraction Rates of Shopping Centers in Dhaka City</div>
+                        <div class="pub-venue">Transportation Research Publication</div>
+                    </div>
+                    <div class="pub-item-right"><div class="pub-cite"><div class="pub-cite-num">18</div><div class="pub-cite-label">Cited</div></div><i class="fas fa-chevron-down" style="color:var(--text-mid);font-size:0.82rem;"></i></div>
+                </div>
+                <div class="pub-body"><div class="pub-body-content"><p class="pub-authors"><strong>Rahman, S.M.R.</strong> et al. (2014). Determination of Trip Attraction Rates of Shopping Centers in Dhaka City. <em>Most cited work — 18 citations.</em></p></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     SKILLS
+════════════════════════════════════════ -->
+<section id="skills" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Tools, software, and methodologies</p>
+        <div class="skills-grid">
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-chart-line"></i></div><h3>Statistical &amp; Econometric</h3></div>
+                <div class="skill-tags">
+                    <span class="skill-tag">NLOGIT</span><span class="skill-tag">RStudio</span><span class="skill-tag">SPSS</span><span class="skill-tag">Minitab</span><span class="skill-tag">Discrete Choice Modeling</span><span class="skill-tag">Regression Analysis</span><span class="skill-tag">Survival Analysis</span><span class="skill-tag">Cluster Analysis</span>
+                </div>
+            </div>
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-code"></i></div><h3>Programming</h3></div>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span><span class="skill-tag">MATLAB</span><span class="skill-tag">R</span><span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span><span class="skill-tag">GeoPandas</span><span class="skill-tag">Scikit-learn</span>
+                </div>
+            </div>
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-brain"></i></div><h3>Machine Learning &amp; AI</h3></div>
+                <div class="skill-tags">
+                    <span class="skill-tag">MLP</span><span class="skill-tag">ANN</span><span class="skill-tag">CNN</span><span class="skill-tag">RNN</span><span class="skill-tag">KAN</span><span class="skill-tag">Time-Series Forecasting</span><span class="skill-tag">Class Imbalance Correction</span><span class="skill-tag">Feature Engineering</span>
+                </div>
+            </div>
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-traffic-light"></i></div><h3>Traffic Simulation &amp; Design</h3></div>
+                <div class="skill-tags">
+                    <span class="skill-tag">CORSIM</span><span class="skill-tag">VISSIM</span><span class="skill-tag">Synchro</span><span class="skill-tag">HCM Methodology</span><span class="skill-tag">Signal Design</span><span class="skill-tag">Roundabout Design</span><span class="skill-tag">Streetmix</span><span class="skill-tag">HSM</span>
+                </div>
+            </div>
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-map"></i></div><h3>Geospatial &amp; Data Engineering</h3></div>
+                <div class="skill-tags">
+                    <span class="skill-tag">ArcGIS</span><span class="skill-tag">QGIS</span><span class="skill-tag">OSMnx</span><span class="skill-tag">OpenStreetMap</span><span class="skill-tag">Data Visualization</span><span class="skill-tag">Missing Data Imputation</span>
+                </div>
+            </div>
+            <div class="skill-group fade-in">
+                <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-drafting-compass"></i></div><h3>CAD &amp; Languages</h3></div>
+                <div class="skill-tags" style="margin-bottom:1rem;">
+                    <span class="skill-tag">SolidWorks</span><span class="skill-tag">AutoCAD</span>
+                </div>
+                <div class="lang-item">
+                    <div class="lang-header"><span class="lang-name">English</span><span class="lang-level">Full Professional</span></div>
+                    <div class="lang-bar"><div class="lang-fill" style="width:90%"></div></div>
+                </div>
+                <div class="lang-item">
+                    <div class="lang-header"><span class="lang-name">Bengali</span><span class="lang-level">Native / Bilingual</span></div>
+                    <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     AWARDS & CERTIFICATIONS
+════════════════════════════════════════ -->
+<section id="awards" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Awards &amp; Certifications</h2>
+        <p class="section-subtitle">Recognition, fellowships, and professional development</p>
+        <div class="awards-grid">
+            <div class="fade-in">
+                <h3>Honors &amp; Awards</h3>
+                <div class="award-item">
+                    <div class="award-icon gold"><i class="fas fa-award"></i></div>
+                    <div class="award-text"><h4>GAANN Fellowship</h4><p>Graduate Assistance in Areas of National Need · U.S. Department of Education · Oregon State University</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon orange"><i class="fas fa-medal"></i></div>
+                    <div class="award-text"><h4>Lilo &amp; Richard Smith Transportation Engineering Scholarship</h4><p>Oregon State University · 2024–2025</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon navy"><i class="fas fa-star"></i></div>
+                    <div class="award-text"><h4>Dean's List of Honor</h4><p>Academic Excellence · Ahsanullah University of Science and Technology</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon green"><i class="fas fa-trophy"></i></div>
+                    <div class="award-text"><h4>University Merit Scholarship</h4><p>Academic Merit Award · AUST</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon gold"><i class="fas fa-palette"></i></div>
+                    <div class="award-text"><h4>1st Prize — Painting Competition</h4><p>Intercollegiate Fine Arts Achievement</p></div>
+                </div>
+            </div>
+            <div class="fade-in">
+                <h3>Certifications</h3>
+                <div class="award-item">
+                    <div class="award-icon navy"><i class="fab fa-r-project"></i></div>
+                    <div class="award-text"><h4>The Data Scientist's Toolbox</h4><p>Professional Data Science Certification</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon orange"><i class="fas fa-flask"></i></div>
+                    <div class="award-text"><h4>Hypothesis Testing in R</h4><p>Statistical Analysis Certification</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon green"><i class="fas fa-road"></i></div>
+                    <div class="award-text"><h4>Introduction to Transportation Asset Management Plan</h4><p>Transportation Professional Development</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon navy"><i class="fas fa-balance-scale"></i></div>
+                    <div class="award-text"><h4>Conflicts of Interest (COI) in Research Training</h4><p>Research Ethics Certification</p></div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon orange"><i class="fas fa-industry"></i></div>
+                    <div class="award-text"><h4>Asphalt Emulsion Series</h4><p>Storage, Handling, Sampling, Testing &amp; Grade Selection</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     SERVICE
+════════════════════════════════════════ -->
+<section id="service" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Professional Service</h2>
+        <p class="section-subtitle">Peer review and community contributions</p>
+        <div class="service-grid">
+            <div class="service-card fade-in">
+                <div class="service-card-icon"><i class="fas fa-book-open"></i></div>
+                <h3>Transportation Research Record</h3>
+                <div class="service-card-role">Peer Reviewer</div>
+                <div class="service-card-date"><i class="fas fa-calendar-alt" style="margin-right:0.3rem"></i>October 2025 – Present</div>
+                <p>Peer review of journal articles in transportation data, safety analysis, econometrics, deep learning, and pavement materials.</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-card-icon"><i class="fas fa-users"></i></div>
+                <h3>Transportation Research Board (TRB)</h3>
+                <div class="service-card-role">Peer Reviewer</div>
+                <div class="service-card-date"><i class="fas fa-calendar-alt" style="margin-right:0.3rem"></i>August 2021 – Present</div>
+                <p>Reviewed 8+ conference papers at TRB Annual Meetings (2022, 2023, 2026) under safety and pavement materials committees.</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-card-icon"><i class="fas fa-hard-hat"></i></div>
+                <h3>American Society of Civil Engineers</h3>
+                <div class="service-card-role">Student Member</div>
+                <div class="service-card-date"><i class="fas fa-id-badge" style="margin-right:0.3rem"></i>Member ID: 12225697</div>
+                <p>Active student member contributing to the professional civil engineering community and transportation engineering outreach.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section id="contact" class="section-padding">
+    <div class="container">
+        <div class="title-bar"></div>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Open to collaboration, research discussions, and professional opportunities</p>
+        <div class="contact-grid">
+            <div class="contact-info-list fade-in">
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-info-text"><h4>Personal Email</h4><a href="mailto:rahatce44@gmail.com">rahatce44@gmail.com</a></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-university"></i></div>
+                    <div class="contact-info-text"><h4>University Email</h4><a href="mailto:rahmansm@oregonstate.edu">rahmansm@oregonstate.edu</a></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-info-text"><h4>Phone</h4><p>(646) 384-5572</p></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-info-text"><h4>Location</h4><p>Corvallis, Oregon 97330, USA</p></div>
+                </div>
+            </div>
+            <div class="fade-in">
+                <p style="color:var(--text-light);font-size:0.92rem;margin-bottom:1.5rem;line-height:1.75;">
+                    Find me across academic and professional platforms. I welcome research collaborations, industry partnerships, and opportunities in transportation engineering and data science.
+                </p>
+                <div class="contact-links-grid">
+                    <a href="https://www.linkedin.com/in/smrahat-rahman/" target="_blank" class="contact-link-card">
+                        <i class="fab fa-linkedin" style="color:#0077B5"></i><span>LinkedIn</span>
+                    </a>
+                    <a href="https://www.researchgate.net/profile/S_M_Rahman5" target="_blank" class="contact-link-card">
+                        <i class="fab fa-researchgate" style="color:#00CCBB"></i><span>ResearchGate</span>
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=HXSZqVsAAAAJ&hl=en" target="_blank" class="contact-link-card">
+                        <i class="fas fa-graduation-cap" style="color:#4285F4"></i><span>Google Scholar</span>
+                    </a>
+                    <a href="https://sites.google.com/view/s-m-rahat/home" target="_blank" class="contact-link-card">
+                        <i class="fas fa-globe" style="color:var(--orange)"></i><span>Personal Site</span>
+                    </a>
+                    <a href="https://portcity.academia.edu/SMRahatRahman" target="_blank" class="contact-link-card">
+                        <i class="fas fa-book" style="color:#41454A"></i><span>Academia.edu</span>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCtNQcqU8VPyu58xGnuA-XBA" target="_blank" class="contact-link-card">
+                        <i class="fab fa-youtube" style="color:#FF0000"></i><span>YouTube</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+    <p>© 2026 <span>S M Rahat Rahman</span> &nbsp;·&nbsp; PhD Researcher, Transportation Engineering &nbsp;·&nbsp; Oregon State University</p>
+    <p style="margin-top:0.5rem;font-size:0.73rem;opacity:0.6;">Oregon State University <span>■</span> Louisiana Tech University</p>
+</footer>
+
+<script>
+// ── NAVBAR scroll + active link ──
+const navbar = document.getElementById('navbar');
+const allNavLinks = document.querySelectorAll('.nav-links a');
+const allSections = document.querySelectorAll('section[id]');
+
+window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+    let cur = '';
+    allSections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 110) cur = s.id;
+    });
+    allNavLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + cur);
+    });
+});
+
+function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+}
+
+// close menu on link click (mobile)
+allNavLinks.forEach(l => l.addEventListener('click', () => {
+    document.getElementById('navLinks').classList.remove('open');
+}));
+
+// ── FADE-IN on scroll ──
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// ── STAT COUNTER ──
+function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const duration = 1600;
+    const step = target / (duration / 16);
+    let current = 0;
+    const timer = setInterval(() => {
+        current += step;
+        if (current >= target) { el.textContent = target + (el.dataset.target === '10' ? '+' : ''); clearInterval(timer); }
+        else { el.textContent = Math.floor(current); }
+    }, 16);
+}
+
+const heroObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            document.querySelectorAll('.stat-number').forEach(animateCounter);
+            heroObserver.disconnect();
+        }
+    });
+}, { threshold: 0.5 });
+const heroEl = document.getElementById('hero');
+if (heroEl) heroObserver.observe(heroEl);
+
+// ── EXPERIENCE expand/collapse ──
+function toggleExp(header) {
+    const role = header.parentElement;
+    role.classList.toggle('open');
+}
+
+// ── PUBLICATION expand/collapse ──
+function togglePub(item) {
+    item.classList.toggle('open');
+}
+
+// ── PUBLICATION filter ──
+function filterPubs(year, btn) {
+    document.querySelectorAll('.pub-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.pub-item').forEach(item => {
+        if (year === 'all' || item.dataset.year === year) {
+            item.style.display = '';
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+</script>
+</body>
+</html>
